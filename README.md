@@ -1,79 +1,76 @@
-# DevLink Mobile
+# 📱 DevLink Mobile - Android Freelance Platform (Kotlin & Jetpack Compose)
 
-Application Android Kotlin / Jetpack Compose qui adapte le projet web **DevLink** en version mobile.
+A modern, full-featured Android application adapting the **DevLink** freelance matchmaking platform for mobile devices. Built with **Kotlin**, **Jetpack Compose**, and **Room Database**.
 
-## Fonctionnalites
+---
 
-- Authentification multi-utilisateur avec trois roles:
-  - `client`
-  - `developer`
-  - `admin`
-- Base de donnees locale `Room`
-- Catalogue de projets avec filtres
-- Publication de projets par les clients
-- Candidatures des developpeurs
-- Acceptation / rejet des candidatures
-- Workspace prive avec:
-  - messages
-  - livrables fichiers
-  - partage de position GPS
-- Avis client sur le developpeur apres livraison
-- Supervision admin des utilisateurs et projets
-- UI Jetpack Compose avec animations `AnimatedContent` / `AnimatedVisibility`
-- Tests unitaires sur les regles metier
+## 🚀 Key Features
 
-## Comptes de demo
+- **Multi-Role Authentication**: Seamless role-based user management for `Client`, `Developer`, and `Admin`.
+- **Project Discovery & Filtering**: Interactive catalog allowing developers to browse, filter, and apply for freelance software projects.
+- **Client Project Management**: Clients can post new project offers, review developer applications, and approve/reject candidates.
+- **Private Collaborative Workspace**: Real-time project dashboard featuring:
+  - Messaging channel between client and developer
+  - Deliverable file attachment submission
+  - Live GPS Location Sharing integration
+- **Review & Rating System**: Post-delivery feedback and rating system for completed projects.
+- **Admin Supervision Dashboard**: Administrative oversight for managing users, project moderation, and platform statistics.
+- **Modern Jetpack Compose UI**: Dynamic UI transitions built using `AnimatedContent` and `AnimatedVisibility`.
+- **Offline First Architecture**: Local database persistence powered by **Room DB**.
+- **Unit Testing**: Comprehensive business logic test suite.
 
-Mot de passe pour tous les comptes:
+---
 
-```text
-password123
+## 🔑 Demo Credentials
+
+> **Default Password for all demo accounts**: `password123`
+
+| Role | Email Address |
+| :--- | :--- |
+| **Admin** | `admin@example.com` |
+| **Client** | `client1@example.com` |
+| **Client** | `client2@example.com` |
+| **Developer** | `dev1@example.com` |
+| **Developer** | `dev2@example.com` |
+| **Developer** | `dev3@example.com` |
+
+---
+
+## 🛠️ Built With
+
+- **Language**: Kotlin 1.9+
+- **UI Framework**: Jetpack Compose (Material3)
+- **Architecture**: MVVM (Model-View-ViewModel) with StateFlow / LiveData
+- **Database**: Android Room Database (SQLite abstraction)
+- **Asynchronous Processing**: Kotlin Coroutines & Flow
+- **Device Sensors**: Location Gateway (GPS Location Sharing)
+- **Build System**: Gradle (Kotlin DSL)
+
+---
+
+## 🚀 Getting Started
+
+### Open in Android Studio
+
+1. Clone or download the repository.
+2. Open Android Studio and select **Open** -> Navigate to the `DevLinkMobile` directory.
+3. Allow Gradle to sync dependencies.
+4. Run on an Android Emulator or physical device (Android 8.0+ / API 26+).
+
+### Local Command Line Build
+
+From the root directory:
+
+```bash
+# Build Debug APK
+./gradlew assembleDebug
+
+# Run Unit Tests
+./gradlew testDebugUnitTest
 ```
 
-Comptes:
+---
 
-```text
-admin@example.com
-client1@example.com
-client2@example.com
-dev1@example.com
-dev2@example.com
-dev3@example.com
-```
+## 📝 Course Project Context
 
-## Ouvrir dans Android Studio
-
-1. Ouvrir le dossier `DevLinkMobile`
-2. Laisser Android Studio synchroniser Gradle
-3. Lancer l'application sur emulateur ou appareil Android
-
-## Build local
-
-Depuis le dossier `DevLinkMobile`:
-
-```powershell
-.\gradlew.bat assembleDebug
-.\gradlew.bat testDebugUnitTest
-```
-
-## Mapping avec les consignes Kotlin
-
-- `Kotlin`: oui
-- `Jetpack Compose`: oui
-- `Base de donnees`: Room locale
-- `Multi-user`: oui, trois roles et comptes multiples
-- `Animations`: oui
-- `Capteur / service appareil`: GPS via partage de position
-- `Tests`: unit tests inclus
-
-## Notes de demo
-
-- Pour la soutenance, le flux le plus fort est:
-  1. connexion client
-  2. creation / ouverture d'un projet
-  3. connexion developpeur
-  4. candidature
-  5. retour client et acceptation
-  6. workspace prive avec message, fichier, position GPS
-  7. cloture du projet et avis final
-
+Developed as part of the **SY43** mobile development course at **UTBM** (Université de Technologie de Belfort-Montbéliard).
